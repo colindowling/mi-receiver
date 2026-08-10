@@ -1,0 +1,9 @@
+{
+  "name": "mi-receiver",
+  "version": "1.0.0",
+  "private": true,
+  "description": "MasterInbox webhook receiver -> Slack speed-to-lead notifier",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=20" }
+}
